@@ -84,9 +84,9 @@ developed during my studies.
 
 ### 🌐 Languages
 
-- 🇧🇷 Portuguese
-- 🇫🇷 French
-- 🇬🇧 English
+-  Portuguese
+-  French
+-  English
 
 ### 🤝 Let's Connect!
 
