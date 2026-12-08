@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Brunel Belloni Ntirenganya
 
-<!--
-**belloni19/belloni19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Software Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a Software Engineering student at **UDF – Centro Universitário do Distrito Federal**, currently exploring the world of technology and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 🎓 Studying Software Engineering at UDF.
+- ✈️ Currently working at GOL Linhas Aéreas.
+- 💻 Exploring software development and programming.
+- 🤖 Interested in Artificial Intelligence and emerging technologies.
+- 🌍 Multilingual: Portuguese, French and English.
+- 🤝 Open to professional connections, collaboration and learning opportunities.
+
+### 🛠️ Areas of Interest
+
+- Software Engineering
+- Programming and Software Development
+- Artificial Intelligence
+- Technology and Innovation
+- Problem Solving
+
+### 📚 Currently Learning
+
+I'm continuously developing my technical knowledge, exploring new tools and building projects to improve my programming skills.
+
+### 🎯 My Goals
+
+- Build practical software projects.
+- Improve my programming skills.
+- Collaborate with other developers.
+- Explore different areas of technology.
+- Grow as a Software Engineer.
+
+### 🌐 Languages
+
+- 🇧🇷 Portuguese
+- 🇫🇷 French
+- 🇬🇧 English
+
+### 🤝 Let's Connect!
+
+I'm always open to meeting new people, exchanging ideas and learning from the developer community.
+
+**Thanks for visiting my profile!** ⭐
