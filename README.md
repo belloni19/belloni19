@@ -32,6 +32,27 @@ I'm continuously developing my technical knowledge, exploring new tools and buil
 - Collaborate with other developers.
 - Explore different areas of technology.
 - Grow as a Software Engineer.
+- 
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp,java" />
+</p>
+
+### 🗄️ Database
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+### 🔧 Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
+
 
 ### 🌐 Languages
 
