@@ -67,6 +67,20 @@ I'm continuously developing my technical knowledge, exploring new tools and buil
   <img src="https://streak-stats.demolab.com?user=belloni19&theme=tokyonight&hide_border=true" />
 </p>
 
+## 🚀 Featured Projects
+
+### 🍽️ Food Cycle
+A project focused on reducing food waste
+by connecting businesses with consumers.
+
+### 🤖 AI Projects
+Exploring Artificial Intelligence
+and prompt engineering applications.
+
+### 💻 Software Engineering
+Academic projects and programming exercises
+developed during my studies.
+
 
 ### 🌐 Languages
 
