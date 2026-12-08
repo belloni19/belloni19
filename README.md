@@ -54,6 +54,20 @@ I'm continuously developing my technical knowledge, exploring new tools and buil
 </p>
 
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=belloni19&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=belloni19&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=belloni19&theme=tokyonight&hide_border=true" />
+</p>
+
+
 ### 🌐 Languages
 
 - 🇧🇷 Portuguese
