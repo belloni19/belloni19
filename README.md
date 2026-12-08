@@ -32,7 +32,7 @@ I'm continuously developing my technical knowledge, exploring new tools and buil
 - Collaborate with other developers.
 - Explore different areas of technology.
 - Grow as a Software Engineer.
-- 
+  
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
